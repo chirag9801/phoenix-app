@@ -1,7 +1,7 @@
 ## Project Structure
 
 ```text
-.
+Phoenix
 ├── backend/
 │   ├── app.py
 │   ├── requirements.txt
