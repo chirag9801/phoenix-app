@@ -2,6 +2,7 @@ const express = require('express');
 const path = require('path');
 
 const app = express();
+const URL = process.env.BACKEND_URL || 'http://localhost:5000/api';
 
 //express to read form-Data
 app.use(express.urlencoded({ extended: true }))
